@@ -79,7 +79,7 @@ BOOL dll_party_injection(HANDLE proc_handle,DWORD total_worker_count, LPVOID*las
 
 
     std::vector<uintptr_t>tpt_instances = FindRemoteTpCallbackInstanceSlotsFromPool(proc_handle,target_pool_ptr);
-    const char dllPath[] = "D:\\cpp\\DllParty\\poc\\testDll.dll";
+    const char dllPath[] = "C:\\cpp\\DLLParty\\testDll.dll";
     const SIZE_T dll_path_size = sizeof(dllPath);
     
 
